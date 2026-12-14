@@ -1,9 +1,11 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<site generator-info-name="WebGrab+Plus/w MDB &amp; REX Postprocess -- version V5.1.4.4 -- Jan van Straaten" site="ertflix.gr">
+<site generator-info-name="WebGrab+Plus/w MDB &amp; REX Postprocess -- version V5.6.1.0 -- Jan van Straaten" site="ertflix.gr">
   <channels>
-    <channel update="i" site="ertflix.gr" site_id="ert-news##ert-news-logo-800x300.png" xmltv_id="EPT NEWS">EPT NEWS</channel>
-    <channel update="i" site="ertflix.gr" site_id="ert-sports-live-ww##ertsports1-logo-800x300.png" xmltv_id="ERT SPORTS 1 LIVE">ERT SPORTS 1 LIVE</channel>
-    <channel update="i" site="ertflix.gr" site_id="ept-world-live##ertworld-logo-800x300-f.png" xmltv_id="EPT WORLD LIVE">EPT WORLD LIVE</channel>
-    <channel update="i" site="ertflix.gr" site_id="voice-live##" xmltv_id="Voice of Greece">Voice of Greece</channel>
+    <channel update="i" site="ertflix.gr" site_id="voice-live##ert-cosmos-logo-1170x330.png" xmltv_id="Voice of Greece">Voice of Greece</channel>
+    <channel update="i" site="ertflix.gr" site_id="ert-news##voulh-tv-world-800x300.png" xmltv_id="ΕΡΤ NEWS">ΕΡΤ NEWS</channel>
+    <channel update="i" site="ertflix.gr" site_id="ert-news-8##rik-logo-1170x330.png" xmltv_id="ΕΡΤ NEWS με Νοηματική">ΕΡΤ NEWS με Νοηματική</channel>
+    <channel update="i" site="ertflix.gr" site_id="ept-world-live##" xmltv_id="ERT Cosmos">ERT Cosmos</channel>
+    <channel update="i" site="ertflix.gr" site_id="boule-web##" xmltv_id="Βουλή TV World">Βουλή TV World</channel>
+    <channel update="i" site="ertflix.gr" site_id="rik-sat##" xmltv_id="RIK SAT">RIK SAT</channel>
   </channels>
 </site>
