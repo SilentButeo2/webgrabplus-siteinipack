@@ -1,11 +1,44 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <site generator-info-name="WebGrab+Plus/w MDB &amp; REX Postprocess -- version V5.6.1.0 -- Jan van Straaten" site="ertflix.gr">
   <channels>
-    <channel update="i" site="ertflix.gr" site_id="voice-live##ert-cosmos-logo-1170x330.png" xmltv_id="Voice of Greece">Voice of Greece</channel>
-    <channel update="i" site="ertflix.gr" site_id="ert-news##voulh-tv-world-800x300.png" xmltv_id="ΕΡΤ NEWS">ΕΡΤ NEWS</channel>
-    <channel update="i" site="ertflix.gr" site_id="ert-news-8##rik-logo-1170x330.png" xmltv_id="ΕΡΤ NEWS με Νοηματική">ΕΡΤ NEWS με Νοηματική</channel>
-    <channel update="i" site="ertflix.gr" site_id="ept-world-live##" xmltv_id="ERT Cosmos">ERT Cosmos</channel>
-    <channel update="i" site="ertflix.gr" site_id="boule-web##" xmltv_id="Βουλή TV World">Βουλή TV World</channel>
-    <channel update="i" site="ertflix.gr" site_id="rik-sat##" xmltv_id="RIK SAT">RIK SAT</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_ERTNews" xmltv_id="EPT News">EPT News</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_ERTNews2" xmltv_id="EPT News 2">EPT News 2</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_ERTNews3" xmltv_id="EPT News 3">EPT News 3</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_ERT1_SignLang" xmltv_id="ERT News Νοηματική ">ERT News Νοηματική </channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_ERT1" xmltv_id="EPT1">EPT1</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_ERT2" xmltv_id="EPT2 ΣΠΟΡ">EPT2 ΣΠΟΡ</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_ERT3" xmltv_id="EPT3">EPT3</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_SEASONAL" xmltv_id="ERTFLIX LIVE">ERTFLIX LIVE</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_ERTSports1" xmltv_id="EPT Sports 1">EPT Sports 1</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_ERTSports2" xmltv_id="EPT Sports 2">EPT Sports 2</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_ERTSports3" xmltv_id="EPT Sports 3">EPT Sports 3</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_ERTSports4" xmltv_id="EPT Sports 4">EPT Sports 4</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_ERTSports5" xmltv_id="ΕΡΤ Sports 5">ΕΡΤ Sports 5</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_ERTSports6" xmltv_id="ΕΡΤ Sports 6">ΕΡΤ Sports 6</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_ERTKids" xmltv_id="EPT Kids">EPT Kids</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_ERTCosmos_new" xmltv_id="ERT Cosmos">ERT Cosmos</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_VOULITV" xmltv_id="ΒΟΥΛΗ TV">ΒΟΥΛΗ TV</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_RIKS" xmltv_id="ΡIK SAT">ΡIK SAT</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_BBC" xmltv_id="BBC World">BBC World</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_DW" xmltv_id="DW ">DW </channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_TV5MONDE" xmltv_id="TV5 MONDE">TV5 MONDE</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_SEASONALRADIO" xmltv_id="Christmas Radio">Christmas Radio</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_PROTO" xmltv_id="ΕΡΤ NEWS Radio">ΕΡΤ NEWS Radio</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_DEFTERO" xmltv_id="ΔΕΥΤΕΡΟ">ΔΕΥΤΕΡΟ</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_TRITO" xmltv_id="ΤΡΙΤΟ">ΤΡΙΤΟ</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_KOSMOS" xmltv_id="KΟΣΜΟΣ">KΟΣΜΟΣ</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_ZEPPELIN" xmltv_id="ZEPPELIN">ZEPPELIN</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_ERASPORT" xmltv_id="ΕΡΑ ΣΠΟΡ">ΕΡΑ ΣΠΟΡ</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_VOICEOFGREECE" xmltv_id="ΦΩΝΗ ΤΗΣ ΕΛΛΑΔΑΣ">ΦΩΝΗ ΤΗΣ ΕΛΛΑΔΑΣ</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_958FM" xmltv_id="95,8 FM">95,8 FM</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_102FM" xmltv_id="102 FM">102 FM</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_DEFTEROLAIKA" xmltv_id="ΔΕΥΤΕΡΟ ΛΑΪΚΑ">ΔΕΥΤΕΡΟ ΛΑΪΚΑ</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_DEFTEROPARADOSIAKA" xmltv_id="ΔΕΥΤΕΡΟ ΠΑΡΑΔΟΣΙΑΚΑ">ΔΕΥΤΕΡΟ ΠΑΡΑΔΟΣΙΑΚΑ</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_TRITOMAESTRO" xmltv_id="ΤΡΙΤΟ ΜΑΕΣΤΡΟ">ΤΡΙΤΟ ΜΑΕΣΤΡΟ</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_KOSMOSJAZZ" xmltv_id="KΟΣΜΟΣ JAZZ">KΟΣΜΟΣ JAZZ</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_RADIO80S" xmltv_id="Radio 80's">Radio 80's</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_RADIO90S" xmltv_id="Radio 90's">Radio 90's</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_VINTAGERADIO" xmltv_id="Vintage Radio">Vintage Radio</channel>
+    <channel update="i" site="ertflix.gr" site_id="ERT_HITSRADIO" xmltv_id="Now Hits Radio">Now Hits Radio</channel>
   </channels>
 </site>
